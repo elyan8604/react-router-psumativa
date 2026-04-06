@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-router-psumativa/static/css/main.0bbd9f62.css",
+    "main.js": "/react-router-psumativa/static/js/main.a3b3fb37.js",
+    "index.html": "/react-router-psumativa/index.html",
+    "main.0bbd9f62.css.map": "/react-router-psumativa/static/css/main.0bbd9f62.css.map",
+    "main.a3b3fb37.js.map": "/react-router-psumativa/static/js/main.a3b3fb37.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0bbd9f62.css",
+    "static/js/main.a3b3fb37.js"
+  ]
+}
